@@ -7,6 +7,9 @@ namespace Task_2_1
     /// </summary>
     internal enum ActionType
     {
+        /// <summary> Действие не выбрано. </summary>
+        None = 0,
+
         /// <summary> Площадь прямоугольника по двум сторонам. </summary>
         RectangleArea = 1,
 
@@ -62,7 +65,7 @@ namespace Task_2_1
 
                 string input = Console.ReadLine() ?? string.Empty;
 
-                if (Enum.TryParse(input, out ActionType result) && Enum.IsDefined(result))
+                if (Enum.TryParse(input, out ActionType result) && result != ActionType.None && Enum.IsDefined(result))
                 {
                     return result;
                 }
