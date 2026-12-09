@@ -14,12 +14,6 @@ namespace Task_1_3
             double heat = GetNumber("Введите отданное количество теплоты Q, Дж: ");
             double capacity = GetNumber("Введите удельную теплоёмкость c, Дж/(кг·°C): ");
 
-            if (mass == 0 || capacity == 0)
-            {
-                Console.WriteLine("Масса и удельная теплоёмкость не могут быть равны нулю.");
-                return;
-            }
-
             double delta = GetTemperatureChange(heat, mass, capacity);
 
             Console.WriteLine($"Температура тела изменилась на {delta} °C.");
@@ -42,8 +36,8 @@ namespace Task_1_3
         /// Вычисляет изменение температуры по формуле Δt = Q / (c * m).
         /// </summary>
         /// <param name="heat"> Количество теплоты Q, Дж. </param>
-        /// <param name="mass"> Масса тела m, кг (не равна нулю). </param>
-        /// <param name="capacity"> Удельная теплоёмкость c, Дж/(кг·°C) (не равна нулю). </param>
+        /// <param name="mass"> Масса тела m, кг. </param>
+        /// <param name="capacity"> Удельная теплоёмкость c, Дж/(кг·°C). </param>
         /// <returns> Изменение температуры, °C. </returns>
         static double GetTemperatureChange(double heat, double mass, double capacity)
         {
