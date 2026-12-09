@@ -17,14 +17,7 @@ namespace Task_1_2
             Console.WriteLine($"Разность: {GetDifference(first, second)}");
             Console.WriteLine($"Произведение: {GetProduct(first, second)}");
 
-            if (second == 0)
-            {
-                Console.WriteLine("Частное: деление на ноль невозможно.");
-            }
-            else
-            {
-                Console.WriteLine($"Частное: {GetQuotient(first, second)}");
-            }
+            Console.WriteLine($"Частное: {GetQuotient(first, second)}");
         }
 
         /// <summary>
@@ -77,7 +70,7 @@ namespace Task_1_2
         /// Вычисляет частное двух чисел.
         /// </summary>
         /// <param name="first"> Делимое. </param>
-        /// <param name="second"> Делитель (не равен нулю). </param>
+        /// <param name="second"> Делитель. </param>
         /// <returns> Частное. </returns>
         static double GetQuotient(double first, double second)
         {
